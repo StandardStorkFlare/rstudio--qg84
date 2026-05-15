@@ -1,4 +1,4 @@
-# 
+# smart RStudio for PC | RStudio for Windows Addon | template-library + database-connection is the best RStudio for PC | RStudio for Windows addon, featuring template-library and
 
 
 
